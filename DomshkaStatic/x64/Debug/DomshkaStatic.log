@@ -1,0 +1,3 @@
+﻿  DomshkaStatic.cpp
+C:\Users\Кирилл\Desktop\DomshkaStatic\DomshkaStatic\DomshkaStatic.cpp(65,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  DomshkaStatic.vcxproj -> C:\Users\Кирилл\Desktop\DomshkaStatic\x64\Debug\DomshkaStatic.exe

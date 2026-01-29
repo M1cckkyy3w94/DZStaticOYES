@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\DomshkaStatic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC42B34F-1374-49EE-9005-A24C7730AEEB}|DomshkaStatic\\DomshkaStatic.vcxproj|C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\DomshkaStatic\\DomshkaStatic\\DomshkaStatic.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AC42B34F-1374-49EE-9005-A24C7730AEEB}|DomshkaStatic\\DomshkaStatic.vcxproj|solutionrelative:DomshkaStatic\\DomshkaStatic.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DomshkaStatic.cpp",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\DomshkaStatic\\DomshkaStatic\\DomshkaStatic.cpp",
+              "RelativeDocumentMoniker": "DomshkaStatic\\DomshkaStatic.cpp",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Desktop\\DomshkaStatic\\DomshkaStatic\\DomshkaStatic.cpp",
+              "RelativeToolTip": "DomshkaStatic\\DomshkaStatic.cpp",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-16T08:51:11.301Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
